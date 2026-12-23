@@ -1,0 +1,6 @@
+name: "web_data_collector"
+title: "Web Data Collector"
+description: "触发词「帮我采集数据」。合规采集公开网页数据：字段设计、选抓取方式、限速与 robots 合规、结构化导出、增量监控。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
